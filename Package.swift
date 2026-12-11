@@ -14,16 +14,8 @@ let package = Package(
             targets: ["Superutils"]
         ),
         .library(
-            name: "SuperutilsTestSupport",
-            targets: ["SuperutilsTestSupport"]
-        ),
-        .library(
             name: "ProtoCodable",
             targets: ["ProtoCodable"]
-        ),
-        .library(
-            name: "SignerSupport",
-            targets: ["SignerSupport"]
         ),
     ],
     dependencies: [
@@ -37,7 +29,6 @@ let package = Package(
             ]
         ),
         .target(name: "Superutils"),
-        .target(name: "SignerSupport"),
         .target(name: "SuperutilsTestSupport"),
         .testTarget(
             name: "ProtoCodableTests",
